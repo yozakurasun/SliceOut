@@ -1,4 +1,4 @@
-using System.Collections;
+ï»¿using System.Collections;
 using System.Collections.Generic;
 using System.Security.Cryptography;
 using Unity.VisualScripting;
@@ -43,13 +43,13 @@ public class Fruit : MonoBehaviour
 
     private Vector3 CalculateVelocity(Vector3 pointA, Vector3 pointB, float angle)
     {
-        // ËoŠp‚ğƒ‰ƒWƒAƒ“‚É•ÏŠ·
+        // å°„å‡ºè§’ã‚’ãƒ©ã‚¸ã‚¢ãƒ³ã«å¤‰æ›
         float rad = angle * Mathf.PI / 180;
-        // …•½•ûŒü‚Ì‹——£x
+        // æ°´å¹³æ–¹å‘ã®è·é›¢x
         float x = Vector2.Distance(new Vector2(pointA.x, pointA.z), new Vector2(pointB.x, pointB.z));
-        // ‚’¼•ûŒü‚Ì‹——£y
+        // å‚ç›´æ–¹å‘ã®è·é›¢y
         float y = pointA.y - pointB.y;
-        // Î•û“ŠË‚ÌŒö®‚ğ‰‘¬“x‚É‚Â‚¢‚Ä‰ğ‚­
+        // æ–œæ–¹æŠ•å°„ã®å…¬å¼ã‚’åˆé€Ÿåº¦ã«ã¤ã„ã¦è§£ã
         float speed = Mathf.Sqrt(-Physics.gravity.y * Mathf.Pow(x, 2) / (2 * Mathf.Pow(Mathf.Cos(rad), 2) * (x * Mathf.Tan(rad) + y)));
         if (float.IsNaN(speed)) return Vector3.zero;
         else return (new Vector3(pointB.x - pointA.x, x * Mathf.Tan(rad), pointB.z - pointA.z).normalized * speed);

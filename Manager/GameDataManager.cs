@@ -1,4 +1,4 @@
-using System;
+ï»¿using System;
 using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
@@ -18,7 +18,7 @@ public class GameDataManager : MonoBehaviour
         var data = _soundDatas.FirstOrDefault(x => x.SoundType == soundType);
         if (data == null)
         {
-            Debug.LogError($"ƒf[ƒ^‚ª‚ ‚è‚Ü‚¹‚ñBKey => {soundType}");
+            Debug.LogError($"ãƒ‡ãƒ¼ã‚¿ãŒã‚ã‚Šã¾ã›ã‚“ã€‚Key => {soundType}");
         }
         return data.AudioClip;
     }

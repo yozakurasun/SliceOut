@@ -1,4 +1,4 @@
-using UnityEngine;
+ï»¿using UnityEngine;
 using DG.Tweening;
 using Cysharp.Threading.Tasks;
 using UnityEngine.SceneManagement;
@@ -21,7 +21,7 @@ public class LoadScene : SingletonMonoBehaviour<LoadScene>
     }
 
     /// <summary>
-    /// ƒtƒF[ƒhŠÖ”
+    /// ãƒ•ã‚§ãƒ¼ãƒ‰é–¢æ•°
     /// </summary>
     /// <returns></returns>
     public static async UniTask Fade(float start, float end, float duration = 0.5f)
